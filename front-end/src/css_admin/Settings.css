@@ -1,0 +1,58 @@
+.admin-dashboard {
+    display: flex;
+    min-height: 100vh;
+    background: #f4f4f4;
+}
+
+.admin-dashboard .dashboard-content {
+    flex: 1;
+    padding: 20px;
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    margin: 20px;
+}
+
+.admin-dashboard .dashboard-content h2 {
+    font-size: 24px;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.admin-dashboard .message {
+    color: green;
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+
+.admin-dashboard .settings-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.admin-dashboard .settings-form label {
+    font-weight: bold;
+    color: #333;
+}
+
+.admin-dashboard .settings-form input {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+.admin-dashboard .settings-form button {
+    padding: 10px;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+    font-size: 16px;
+    background-color: #007bff;
+    color: #fff;
+}
+
+.admin-dashboard .settings-form button:hover {
+    background-color: #0056b3;
+}

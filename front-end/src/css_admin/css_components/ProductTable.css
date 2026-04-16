@@ -1,0 +1,97 @@
+/* Product Table Container */
+.table-container {
+    width: 100%;
+    padding: 20px;
+    background: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    overflow-x: auto;
+}
+
+.table-container h2 {
+    margin-bottom: 15px;
+    text-align: center;
+    color: #333;
+}
+
+/* Table Styles */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #f8f8f8;
+}
+
+thead {
+    background: #3498db;
+    color: #fff;
+}
+
+thead th {
+    padding: 12px;
+    text-align: left;
+}
+
+tbody tr {
+    border-bottom: 1px solid #ddd;
+    transition: background 0.3s;
+}
+
+tbody tr:hover {
+    background: #f1f1f1;
+}
+
+tbody td {
+    padding: 10px;
+    text-align: left;
+}
+
+/* Product Image */
+.product-image {
+    width: 50px;
+    height: 50px;
+    border-radius: 5px;
+    object-fit: cover;
+}
+
+/* Buttons */
+.edit-btn, .delete-btn {
+    border: none;
+    background: none;
+    cursor: pointer;
+    font-size: 18px;
+    padding: 5px;
+    margin: 0 5px;
+    transition: color 0.3s;
+}
+
+.edit-btn {
+    color: #f39c12;
+}
+
+.delete-btn {
+    color: #e74c3c;
+}
+
+.edit-btn:hover {
+    color: #d68910;
+}
+
+.delete-btn:hover {
+    color: #c0392b;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .table-container {
+        padding: 10px;
+    }
+    
+    table {
+        font-size: 14px;
+    }
+    
+    .product-image {
+        width: 40px;
+        height: 40px;
+    }
+}

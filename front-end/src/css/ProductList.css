@@ -1,0 +1,349 @@
+.navbar {
+  display: flex;
+  justify-content:space-between ;
+  align-items: center;
+  background: linear-gradient(220.55deg, #7CF7FF 0%, #4B73FF 100%);
+  padding: 15px 20px;
+  color: white;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+.company-name {
+  font-size: 26px;
+  font-weight: bold;
+  color: #CC2B52;
+}
+
+
+.search-container {
+  display: flex;
+  align-items: center;
+  gap: 5px; 
+  background: #fff;
+  border: 2px solid #007bff; 
+  border-radius: 25px; /* Rounded container */
+  padding: 2px 5px;
+  width: fit-content;
+}
+
+/* Input field */
+#search-box {
+  flex: 1;
+  padding: 6px 8px; 
+  font-size: 14px;
+  border: none;
+  outline: none;
+  width: 200px; 
+  border-radius: 20px;
+  height: 35px;
+}
+
+.search-container input[type="text"] {
+  padding: 10px 12px; 
+  font-size: 14px; 
+  border: 2px solid #ccc; 
+  outline: none; 
+  border-radius: 25px; 
+  width: 200px; 
+  height: 30px; 
+  transition: border-color 0.3s ease, box-shadow 0.3s ease; 
+}
+/*---------------Input search Text---------------*/
+input[type="text"]:focus {
+  border-color: #3b82f6; /* Focus border color */
+  box-shadow: 0 0 5px rgba(59, 130, 246, 0.5); 
+}
+
+input[type="text"]::placeholder {
+  color: #888; /* Placeholder color */
+  font-style: italic; /* Italicized placeholder text */
+}
+/*------------------------------------------------*/
+
+/* Search button */
+.search-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px; /* Match input height */
+  height: 36px; /* Same height as input field */
+  border: none;
+  background-color: #007bff;
+  color: white;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.2s ease;
+  padding: 0; /* Remove any extra padding */
+}
+
+/* Icon inside the button */
+.search-btn svg {
+  width: 18px;
+  height: 18px;
+}
+
+/* Hover effect */
+.search-btn:hover {
+  background-color: #0056b3;
+  transform: scale(1.05);
+}
+
+
+
+
+
+.category-dropdown {
+  position: relative;
+  display: flex;
+  align-items: center;
+  background: #fff;
+  border: 2px solid #007bff; /* Border color */
+  border-radius: 25px; /* Rounded corners */
+  padding: 2px 5px;
+  width: fit-content;
+  height: 36px; /* Same height as search-container */
+}
+
+/* Dropdown select */
+.category-dropdown select {
+  padding: 6px 10px; /* Adjust padding */
+  font-size: 14px;
+  border: none;
+  outline: none;
+  width: 200px; /* Same width as search box */
+  border-radius: 20px; /* Match container */
+  height: 36px; /* Same height as search box */
+  background-color: white;
+  color: #333;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+/* Hover effect */
+.category-dropdown select:hover {
+  border-color: #0056b3;
+}
+
+/* Focus effect */
+.category-dropdown select:focus {
+  border-color: #0056b3;
+  box-shadow: 0px 0px 5px rgba(0, 91, 187, 0.5);
+}
+
+ /* Common style for cart and sell buttons */
+.cart-btn,
+.sell-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 3px;
+  padding: 10px 14px;
+  font-size: 16px;
+  font-weight: 600;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s ease-in-out, transform 0.2s ease;
+  min-width: 120px;
+  height: 40px;
+  /* margin-right: 8%; */
+}
+
+/* Specific styling for Cart button */
+.cart-btn {
+  background-color: #28a745; /* WhatsApp green */
+}
+
+.cart-btn:hover {
+  background-color: #1ebe57;
+  transform: translateY(-2px);
+}
+
+.cart-btn svg {
+  font-size: 20px; /* Optional: Adjust icon size */
+}
+
+/* Specific styling for Sell button */
+.sell-button {
+  background-color: #ff5722;
+}
+
+.sell-button:hover {
+  background-color: #e64a19;
+  transform: translateY(-2px);
+}
+
+.sell-button svg {
+  font-size: 18px;
+}
+
+
+/* Ensure all buttons are of similar width */
+.search-btn {
+  width: 50px; /* Adjust width for uniformity */
+  height: 50px; /* Match button height */
+}
+
+.poster {
+  margin-left: 3%;
+  margin-top: 20px;
+  background: linear-gradient(220.55deg, #24CFC5 0%, #001C63 100%);
+  width: 94%;
+  height: 300px;
+  border-radius: 10px;
+  display: flex;
+}
+
+  .product-list {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    gap: 20px;
+    padding: 20px;
+  }
+  
+  .card {
+    width: 200px;
+    height: 300px;
+    border: 1px solid #206cdf;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: white;
+  }
+  
+  .modal {
+    display: none;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: white;
+    padding: 20px;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.5);
+  }
+  
+  .modal-close {
+    background: red;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    cursor: pointer;
+  }
+  
+  .footer-bottom {
+    text-align: center;
+    padding: 10px;
+    background-color: #333;
+    color: white;
+  }
+  
+
+  /* ------------------------------------ */
+  .row {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px;
+  }
+  
+  .card {
+    width: 250px;
+    background: white;
+    border-radius: 10px;
+    padding: 15px;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  }
+  
+  .card img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 5px;
+  }
+  
+  .buy-btn {
+    background: #007bff;
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    margin-top: 10px;
+    cursor: pointer;
+    border-radius: 5px;
+  }
+  
+  .buy-btn:hover {
+    background: #0056b3;
+  }
+  
+  .no-products {
+    text-align: center;
+    font-size: 18px;
+    color: gray;
+    margin-top: 20px;
+  }
+  
+  /* --------------------------------- */
+  /* CARD CSS */
+  
+  .card {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    text-align: center;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2);
+  }
+  
+  .product-image {
+    width: 100%; 
+    height: 200px;
+    object-fit: cover; 
+    border-radius: 8px;
+  }
+  
+  .buy-btn {
+    margin-top: auto; 
+    padding: 8px 12px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+  
+  .buy-btn:hover {
+    background-color: #0056b3;
+  }
+  
+
+  /*-----------------user profile css-------- */
+  .profile-btn {
+    background: #2ba9cc;
+    border: none;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 8px; 
+    width: 60px; 
+    height: 40px;
+    border-radius: 10%; 
+    transition: all 0.3s ease-in-out;
+    margin-right: 5%;
+  }
+  
+  .profile-btn:hover {
+    background-color: #0056b3;
+  }
+  
+  .user-icon{
+    font-size: large;
+  }

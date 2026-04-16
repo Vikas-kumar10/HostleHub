@@ -1,0 +1,70 @@
+.cycle {
+  max-width: 500px;
+  margin: 40px auto;
+  padding: 20px;
+  background: #f8f9fa;
+  border-radius: 10px;
+  box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+  font-family: Arial, sans-serif;
+}
+
+.cycle h2 {
+  text-align: center;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+.cycle form {
+  display: flex;
+  flex-direction: column;
+}
+
+.cycle label {
+  font-weight: bold;
+  margin: 10px 0 5px;
+  color: #444;
+}
+
+.cycle input,
+.cycle select,
+.cycle textarea {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 16px;
+}
+
+.cycle textarea {
+  resize: vertical;
+  height: 80px;
+}
+
+.cycle input[type="file"] {
+  border: none;
+  padding: 5px;
+}
+
+.cycle .image-preview {
+  display: block;
+  width: 100px;
+  height: auto;
+  margin: 10px 0;
+  border-radius: 5px;
+}
+
+.cycle .cycle-btn {
+  margin-top: 15px;
+  background: #007bff;
+  color: white;
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.cycle .cycle-btn:hover {
+  background: #0056b3;
+}

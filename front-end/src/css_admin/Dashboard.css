@@ -1,0 +1,122 @@
+/* Layout container for sidebar and main content */
+.admin-dashboard {
+  display: flex;
+}
+
+/* Main content beside the sidebar */
+.dashboard-main-content {
+  flex: 1;
+  padding: 20px;
+  margin-left: 240px; /* Match sidebar width */
+  background-color: #f9f9f9;
+  min-height: 100vh;
+  box-sizing: border-box;
+}
+
+/* Product grid layout */
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+/* Product card styling */
+.product-card {
+  background-color: white;
+  border-radius: 10px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  padding: 15px;
+  transition: transform 0.2s;
+}
+
+.product-card:hover {
+  transform: translateY(-5px);
+}
+
+.product-img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+
+.product-details h3 {
+  margin: 0 0 10px;
+  font-size: 18px;
+  color: #333;
+}
+
+.product-meta {
+  margin: 5px 0;
+  font-size: 14px;
+  color: #666;
+}
+
+.no-products {
+  font-size: 18px;
+  color: #888;
+  text-align: center;
+  padding: 40px 0;
+}
+
+
+
+/*
+.admin-dashboard {
+  display: flex;
+  min-height: 100vh;
+  font-family: Arial, sans-serif;
+}
+
+.admin-dashboard.dashboard-content {
+  flex: 1;
+  padding: 30px;
+  background-color: #f9f9f9;
+}
+
+.admin-dashboard.dashboard-content h2 {
+  margin-bottom: 20px;
+  font-size: 28px;
+  color: #333;
+}
+
+.admin-dashboard.product-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 20px;
+}
+
+.admin-dashboard.product-card {
+  background-color: white;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  padding: 15px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  transition: transform 0.2s ease;
+}
+
+.admin-dashboard.product-card:hover {
+  transform: translateY(-4px);
+}
+
+.admin-dashboard.product-image {
+  width: 100%;
+  height: 200px;
+  object-fit: contain;
+  border-radius: 8px;
+  margin-bottom: 10px;
+  background-color: #f0f0f0;
+}
+
+.admin-dashboard.product-info h3 {
+  font-size: 20px;
+  margin-bottom: 8px;
+  color: #333;
+}
+
+.admin-dashboard.product-info p {
+  margin: 4px 0;
+  color: #666;
+}
+  */

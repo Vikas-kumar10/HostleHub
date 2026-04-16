@@ -1,0 +1,73 @@
+.profile-container {
+    width: 450px;
+    margin: 50px auto;
+    padding: 20px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    text-align: center;
+    border: 2px solid #ddd; /* Border added */
+    transition: transform 0.3s ease-in-out;
+  }
+  
+  .profile-container:hover {
+    transform: translateY(-5px);
+  }
+  
+  .profile-icon {
+    font-size: 60px;
+    color: #007bff;
+    margin-bottom: 10px;
+  }
+  
+  .profile-container h2 {
+    font-size: 22px;
+    color: #e00c0c;
+    margin-bottom: 15px;
+    background-color: black;
+    border-radius: 5px;
+  }
+  
+  /* ✅ Updated table styling */
+  .user-details-table {
+    width: 100%;
+    margin-top: 20px;
+    border-collapse: collapse;
+  }
+  
+  .user-details-table td {
+    padding: 10px;
+    border: 1px solid #4f0707;
+    text-align: left;
+  }
+  
+  .user-details-table td:first-child {
+    width: 40%;
+    font-weight: bold;
+    background-color: #d3a7a7;
+  }
+  
+  .user-details-table td:last-child {
+    color: #0d1999;
+    font-size: large;
+    font-weight: 400;
+  }
+  
+  /* ✅ Button styling */
+  .logout-btn {
+    background: #ff4d4d;
+    color: white;
+    border: none;
+    padding: 12px;
+    width: 100%;
+    cursor: pointer;
+    border-radius: 5px;
+    margin-top: 20px;
+    font-size: 16px;
+    transition: background 0.3s ease-in-out;
+  }
+  
+  .logout-btn:hover {
+    background: #cc0000;
+  }
+  

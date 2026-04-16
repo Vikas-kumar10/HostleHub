@@ -1,0 +1,77 @@
+/* Background container */
+.image {
+  width: 100%;
+  height: 570px;
+  background-image: url("../assets/SellImage.png");
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+/* Category selection box */
+#category-selection {
+  width: 100%;
+  max-width: 500px;
+  padding: 20px;
+  border-radius: 10px;
+  margin-left: 8%;
+  
+}
+
+/* Heading */
+#category-selection h2 {
+  font-size: 1.8rem;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+/* Button container */
+#category-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* Buttons */
+#category-list button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 12px;
+  width: 100%;
+  font-size: 1.1rem;
+  font-weight: bold;
+  border: none;
+  background: #007bff;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s, transform 0.2s;
+}
+
+/* Icons inside buttons */
+#category-list button i {
+  font-size: 1.3rem;
+}
+
+/* Hover effect */
+#category-list button:hover {
+  background: #0056b3;
+  transform: scale(1.05);
+}
+
+/* Responsive design */
+@media (max-width: 480px) {
+  #category-selection {
+    width: 95%;
+  }
+
+  #category-list button {
+    font-size: 1rem;
+    padding: 10px;
+  }
+
+  #category-list button i {
+    font-size: 1.1rem;
+  }
+}

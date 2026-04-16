@@ -1,0 +1,82 @@
+.flex {
+  display: flex;
+}
+
+.manage-orders-container {
+  width: 100%;
+  padding: 20px;
+}
+
+.filter-container select {
+  padding: 8px;
+  margin-left: 5px;
+}
+
+.order-list {
+  margin-top: 20px;
+}
+
+.order-card {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 20px;
+  background-color: #f9f9f9;
+}
+
+.order-header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+
+.status-pill {
+  padding: 5px 10px;
+  border-radius: 20px;
+  font-weight: bold;
+}
+
+.status-delivered {
+  background-color: #4caf50;
+  color: white;
+}
+
+.status-pending {
+  background-color: #ff9800;
+  color: white;
+}
+
+.customer-info, .shipping-info, .payment-info, .items-info {
+  margin-top: 20px;
+}
+
+.font-semibold {
+  font-weight: 600;
+}
+
+.mb-6 {
+  margin-bottom: 1.5rem;
+}
+
+.ml-4 {
+  margin-left: 1rem;
+}
+
+.mr-2 {
+  margin-right: 0.5rem;
+}
+
+.p-4 {
+  padding: 1rem;
+}
+
+.shadow-lg {
+  box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.text-3xl {
+  font-size: 2rem;
+}
+
+.text-red-500 {
+  color: #f87171;
+}

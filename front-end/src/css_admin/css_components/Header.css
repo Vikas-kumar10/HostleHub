@@ -1,0 +1,77 @@
+/* Header container */
+.admin-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 20px;
+    background-color: #2c3e50;
+    color: white;
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* Logo styling */
+.admin-header .logo h2 {
+    margin: 0;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+/* Admin info section */
+.admin-header .admin-info {
+    position: relative;
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+}
+
+/* Profile container */
+.admin-header .profile {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+/* Profile icon styling */
+.admin-header .profile-icon {
+    font-size: 28px;
+}
+
+/* Dropdown menu */
+.admin-header .dropdown-menu {
+    position: absolute;
+    top: 100%;
+    right: 0;
+    background: white;
+    color: black;
+    border-radius: 5px;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    min-width: 150px;
+}
+
+.admin-header .dropdown-menu a, 
+.admin-header .dropdown-menu button {
+    display: flex;
+    align-items: center;
+    padding: 10px;
+    border: none;
+    background: none;
+    text-decoration: none;
+    color: black;
+    font-size: 16px;
+    cursor: pointer;
+    width: 100%;
+    text-align: left;
+}
+
+.admin-header .dropdown-menu a:hover, 
+.admin-header .dropdown-menu button:hover {
+    background-color: #f1f1f1;
+}
+
+/* Dropdown icons */
+.admin-header .dropdown-menu svg {
+    margin-right: 8px;
+}

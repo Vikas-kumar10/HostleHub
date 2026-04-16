@@ -1,0 +1,129 @@
+/* Container for the payment success content */
+.payment-container {
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: #f4f7fc;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    font-family: 'Arial', sans-serif;
+  }
+  
+  .payment-container h2 {
+    color: #4caf50;
+    font-size: 28px;
+    text-align: center;
+  }
+  
+  .payment-container h3 {
+    color: #333;
+    font-size: 22px;
+    margin-top: 20px;
+    text-align: center;
+  }
+  
+  .payment-container table {
+    width: 100%;
+    margin-top: 20px;
+    border-collapse: collapse;
+  }
+  
+  .payment-container th, .payment-container td {
+    padding: 12px 15px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+  }
+  
+  .payment-container th {
+    background-color: #f2f2f2;
+    color: #333;
+  }
+  
+  .payment-container td {
+    background-color: #fff;
+  }
+  
+  
+  .payment-container .back-link {
+    display: inline-block;
+    /* padding: 10px 20px; */
+    margin-top: 30px;
+    text-align: center;
+    text-decoration: none;
+    /* background-color: #4caf50; */
+    color: rgb(3, 3, 35);
+    font-size: 16px;
+    border-radius: 5px;
+    cursor: pointer;
+    
+  }
+  
+  .payment-container .back-link:hover {
+    background-color: #45a049;
+  }
+  
+  /* Link for downloading PDF */
+  .payment-container .back-link:active {
+    background-color: #3c8d40;
+  }
+  
+  .payment-container button {
+    background-color: #4caf50;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 20px;
+    text-align: center;
+    font-size: 16px;
+  }
+  
+  .payment-container button:hover {
+    background-color: #45a049;
+  }
+  
+  .payment-container .download-btn {
+    text-align: center;
+  }
+  
+  .payment-container h4 {
+    margin-top: 20px;
+    font-size: 20px;
+    color: #333;
+    text-align: center;
+  }
+  
+  .payment-container .download-btn {
+    display: block;
+    margin: 20px auto;
+    padding: 10px 20px;
+    font-size: 16px;
+    background-color: #2196f3;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+  }
+  
+  .payment-container .download-btn:hover {
+    background-color: #1976d2;
+  }
+  
+  .payment-container a {
+    color: #2196f3;
+    text-decoration: none;
+  }
+  
+  .payment-container a:hover {
+    text-decoration: underline;
+  }
+  
+  /* Styling the error message */
+  .payment-container .error {
+    color: red;
+    font-size: 16px;
+    text-align: center;
+  }
+  
+  
+  
